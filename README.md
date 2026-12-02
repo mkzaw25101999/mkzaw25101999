@@ -83,12 +83,6 @@ const minKhantZaw = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mkzaw25101999&theme=tokyonight" height="170" />
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mkzaw25101999&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
 </p>
